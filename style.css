@@ -1,0 +1,128 @@
+body {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh; 
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 0 20px;
+}
+
+header, main, footer {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+header {
+  padding: 40px 0;
+  text-align: center;
+}
+
+footer {
+  padding: 40px 0;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+main {
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+    padding-bottom: 50px;
+}
+
+.assignment-card {
+    position: relative; 
+    background: #ffffff;
+    border: 1px solid #e1e4e8;
+    border-radius: 12px;
+    padding: 25px;
+    transition: all 0.3s ease; 
+}
+
+.assignment-card:hover {
+    background-color: blueviolet;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.assignment-card:hover p {
+    color: #eee;
+}
+
+.card-info {
+    padding-right: 130px; 
+}
+
+.card-info h3 {
+    margin: 0; 
+    font-size: 1.25rem;
+    margin-bottom: 5px;
+}
+
+.card-info p {
+    margin: 0;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+
+
+details {
+    width: 100%;
+}
+
+
+summary {
+    position: absolute; 
+    top: 25px;          
+    right: 25px;        
+    
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: bold;
+    list-style: none; 
+    transition: background 0.2s;
+    user-select: none;
+}
+
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary:hover {
+    background-color: #0056b3; 
+}
+
+.assignment-card:hover summary {
+    background-color: white;
+    color: blueviolet;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+pre {
+    background: #282c34;
+    color: #abb2bf;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 20px; 
+    overflow-x: auto;
+    font-size: 0.9rem;
+    border: 1px solid #444; 
+    
+}
+
+code {
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+}

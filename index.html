@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rohit - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Rohit Thapa Magar</h1>
+    <p>A collection of my recent assignments and projects.</p>
+  </header>
+  
+  <main class="assignment-container">
+    
+    <section class="assignment-card">
+      <div class="card-info"> 
+          <h3>Assignment One: Phone Directory</h3>
+          <p>A simple phone directory application that allows users to add, view, search, update, and delete contacts.</p> 
+      </div>
+        
+      <details>
+        <summary>View Code</summary>
+        <pre><code>#!/bin/bash 
+FILE="phonedirectory.txt"
+touch $FILE
+
+while true; do
+  echo "PHONE DIRECTORY"
+  echo "1. Add Contact"
+  echo "2. View contact"
+  echo "3. Search contact"
+  echo "4. Update contact"
+  echo "5. Delete contact"
+  echo "6. Exit"
+  read -p "Choose (1-6):" choice 
+
+  case $choice in 
+    1) read -p "Enter Name: " name
+       read -p "Enter Number: " num
+       echo "$name:$num" >> $FILE
+       echo "Done" ;;
+  
+    2) cat $FILE ;;
+  
+    3) read -p "Enter the name you want to search: " name
+       grep -i "$name" $FILE
+       ;;  
+
+    4) read -p "Enter name you want to edit: " name
+       grep -v "$name:" $FILE > temp.txt
+       mv temp.txt $FILE
+       read -p "Enter new name: " name
+       read -p "Enter new number: " num
+       echo "$name:$num" >> $FILE
+       echo "Contact updated sucessfully"
+       ;; 
+
+    5) read -p "Name to delete: " name
+       grep -v "$name:" $FILE > temp.txt
+       mv temp.txt $FILE           
+       echo "contact deleted"
+       ;;  
+
+    6) echo "Goodbye"
+       break ;;
+
+    *) echo "Invalid Input" ;;
+     
+  esac
+done</code></pre>
+      </details>
+    </section>
+
+    <section class="assignment-card">
+      <div class="card-info"> 
+          <h3>Assignment Two: </h3>
+          <p>Assignment Two.</p> 
+      </div>
+        
+      <details>
+        <summary>View Code</summary>
+        <pre><code>
+          example code 
+        </code></pre>
+      </details>
+    </section>
+    
+  </main>
+
+  <footer>
+        <p>&copy; Rohit Thapa Magar. Built with HTML & CSS.</p>
+  </footer>
+</body>
+</html>
