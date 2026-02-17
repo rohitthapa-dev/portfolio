@@ -36,12 +36,18 @@ main {
 }
 
 .assignment-card {
-    position: relative; 
     background: #ffffff;
     border: 1px solid #e1e4e8;
     border-radius: 12px;
     padding: 25px;
-    transition: all 0.3s ease; 
+  
+    display: flex;              
+    justify-content: space-between; 
+    align-items: flex-start;    
+    flex-wrap: wrap;            
+    gap: 20px;                  
+    
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .assignment-card:hover {
@@ -56,7 +62,9 @@ main {
 }
 
 .card-info {
-    padding-right: 130px; 
+    padding-right: 0;   
+    flex: 1;            
+    min-width: 250px;   
 }
 
 .card-info h3 {
@@ -72,28 +80,28 @@ main {
 }
 
 
-
 details {
-    width: 100%;
+    width: auto; 
+    flex-shrink: 0; 
 }
 
+details[open] {
+    width: 100%; 
+    flex-basis: 100%; 
+    margin-top: 15px;
+}
 
 summary {
-    position: absolute; 
-    top: 25px;          
-    right: 25px;        
-    
     display: inline-block;
-    padding: 8px 16px;
+    padding: 10px 20px;
     background-color: #007bff;
     color: white;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 0.85rem;
+    border-radius: 6px;
     font-weight: bold;
-    list-style: none; 
+    font-size: 0.85rem;
+    cursor: pointer;
+    list-style: none;
     transition: background 0.2s;
-    user-select: none;
 }
 
 
@@ -124,5 +132,5 @@ pre {
 }
 
 code {
-    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-family: 'SFMono-Regular', Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
