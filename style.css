@@ -1,18 +1,20 @@
 body {
-    display: grid;
-    grid-template-rows: auto 1fr auto;
-    min-height: 100vh; 
-    font-family: 'Segoe UI', system-ui, sans-serif;
-    line-height: 1.6;
-    background-color: #f4f7f6;
-    margin: 0;
-    padding: 0 20px;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f7f6;
+  margin: 0;
+  padding: 0 20px;
 }
 
-header, main, footer {
-    width: 100%;
-    max-width: 850px;
-    margin: 0 auto;
+header,
+main,
+footer {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
 }
 
 header {
@@ -29,108 +31,128 @@ footer {
 }
 
 main {
-    display: flex;
-    flex-direction: column; 
-    gap: 20px;
-    padding-bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 50px;
 }
 
 .assignment-card {
-    background: #ffffff;
-    border: 1px solid #e1e4e8;
-    border-radius: 12px;
-    padding: 25px;
-  
-    display: flex;              
-    justify-content: space-between; 
-    align-items: flex-start;    
-    flex-wrap: wrap;            
-    gap: 20px;                  
-    
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
+  background: #ffffff;
+  border: 1px solid #e1e4e8;
+  border-radius: 12px;
+  padding: 20px;
 
-.assignment-card:hover {
-    background-color: blueviolet;
-    color: white;
-    transform: translateY(-2px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-}
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  position: relative;
+  gap: 20px;
 
-.assignment-card:hover p {
-    color: #eee;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease,
+    color 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+
+  min-height: 140px;
+  padding-right: 140px;
+
+  animation: fadeIn 0.6s ease forwards;
+  opacity: 0;
+  filter: blur(4px);
 }
 
 .card-info {
-    padding-right: 0;   
-    flex: 1;            
-    min-width: 250px;   
+  flex: 1;
+  min-width: 250px;
 }
 
 .card-info h3 {
-    margin: 0; 
-    font-size: 1.25rem;
-    margin-bottom: 5px;
+  margin: 0 0 5px 0;
+  font-size: 1.25rem;
 }
 
 .card-info p {
-    margin: 0;
-    color: #555;
-    font-size: 0.95rem;
+  margin: 0;
+  color: #555;
+  font-size: 0.95rem;
 }
 
-
-details {
-    width: auto; 
-    flex-shrink: 0; 
+.card-buttons {
+  display: flex;
+  gap: 10px;
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
 }
 
-details[open] {
-    width: 100%; 
-    flex-basis: 100%; 
-    margin-top: 15px;
+.btn {
+  padding: 10px 18px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease;
 }
 
-summary {
-    display: inline-block;
-    padding: 10px 20px;
-    background-color: #007bff;
-    color: white;
-    border-radius: 6px;
-    font-weight: bold;
-    font-size: 0.85rem;
-    cursor: pointer;
-    list-style: none;
-    transition: background 0.2s;
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
 }
 
-
-summary::-webkit-details-marker {
-    display: none;
+.live-btn {
+  background-color: #007bff;
+  color: white;
 }
 
-summary:hover {
-    background-color: #0056b3; 
+.live-btn:hover {
+  background-color: #0056b3;
 }
 
-.assignment-card:hover summary {
-    background-color: white;
-    color: blueviolet;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+.github-btn {
+  background-color: #333;
+  color: white;
 }
 
-pre {
-    background: #282c34;
-    color: #abb2bf;
-    padding: 15px;
-    border-radius: 6px;
-    margin-top: 20px; 
-    overflow-x: auto;
-    font-size: 0.9rem;
-    border: 1px solid #444; 
-    
+.github-btn:hover {
+  background-color: #555;
 }
 
-code {
-    font-family: 'SFMono-Regular', Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+.assignment-card:hover .live-btn {
+  background-color: white;
+  color: blueviolet;
+}
+
+.assignment-card:hover .github-btn {
+  background-color: white;
+  color: #333;
+}
+
+.assignment-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.assignment-card:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.assignment-card:nth-child(3) {
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+  }
 }
