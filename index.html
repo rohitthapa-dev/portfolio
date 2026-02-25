@@ -1,96 +1,68 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rohit - Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header>
-    <h1>Rohit Thapa Magar</h1>
-    <p>A collection of my recent assignments and projects.</p>
-  </header>
-  
-  <main class="assignment-container">
-    
-    <section class="assignment-card">
-      <div class="card-info"> 
-          <h3>Assignment One: Phone Directory</h3>
-          <p>A simple phone directory application that allows users to add, view, search, update, and delete contacts.</p> 
-      </div>
-        
-      <details>
-        <summary>View Code</summary>
-        <pre><code>#!/bin/bash 
-FILE="phonedirectory.txt"
-touch $FILE
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rohit - Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Rohit Thapa Magar</h1>
+      <p>A collection of my recent assignments and projects.</p>
+    </header>
 
-while true; do
-  echo "PHONE DIRECTORY"
-  echo "1. Add Contact"
-  echo "2. View contact"
-  echo "3. Search contact"
-  echo "4. Update contact"
-  echo "5. Delete contact"
-  echo "6. Exit"
-  read -p "Choose (1-6):" choice 
+    <main class="assignment-container">
+      <section class="assignment-card">
+        <div class="card-info">
+          <h3>Phone Directory (Bash CLI Tool)</h3>
+          <p>
+            A simple phone directory application that allows users to add, view,
+            search, update, and delete contacts.
+          </p>
+        </div>
 
-  case $choice in 
-    1) read -p "Enter Name: " name
-       read -p "Enter Number: " num
-       echo "$name:$num" >> $FILE
-       echo "Done" ;;
-  
-    2) cat $FILE ;;
-  
-    3) read -p "Enter the name you want to search: " name
-       grep -i "$name" $FILE
-       ;;  
+        <div class="card-buttons">
+          <a
+            href="https://git.bajratechnologies.com/j-26-02/j-26-02-angular/rohit-magar/linuxassignment-repo"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn github-btn"
+          >
+            GitHub
+          </a>
+        </div>
+      </section>
 
-    4) read -p "Enter name you want to edit: " name
-       grep -v "$name:" $FILE > temp.txt
-       mv temp.txt $FILE
-       read -p "Enter new name: " name
-       read -p "Enter new number: " num
-       echo "$name:$num" >> $FILE
-       echo "Contact updated sucessfully"
-       ;; 
+      <section class="assignment-card">
+        <div class="card-info">
+          <h3>Figma to HTML Landing Page</h3>
+          <p>Converted Figma design into a responsive HTML & CSS website.</p>
+        </div>
 
-    5) read -p "Name to delete: " name
-       grep -v "$name:" $FILE > temp.txt
-       mv temp.txt $FILE           
-       echo "contact deleted"
-       ;;  
+        <div class="card-buttons">
+          <a
+            href="http://figma-html-assignment-6a4d43.pages.bajratechnologies.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn live-btn"
+          >
+            Live Demo
+          </a>
 
-    6) echo "Goodbye"
-       break ;;
-
-    *) echo "Invalid Input" ;;
-     
-  esac
-done</code></pre>
-      </details>
-    </section>
-
-    <section class="assignment-card">
-      <div class="card-info"> 
-          <h3>Assignment Two: </h3>
-          <p>Assignment Two.</p> 
-      </div>
-        
-      <details>
-        <summary>View Code</summary>
-        <pre><code>
-          example code 
-        </code></pre>
-      </details>
-    </section>
-    
-  </main>
-
-  <footer>
-        <p>&copy; Rohit Thapa Magar. Built with HTML & CSS.</p>
-  </footer>
-</body>
+          <a
+            href="https://git.bajratechnologies.com/j-26-02/j-26-02-angular/rohit-magar/figma-html-assignment"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn github-btn"
+          >
+            GitHub
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; Rohit Thapa Magar. Built with HTML & CSS.</p>
+    </footer>
+  </body>
 </html>
