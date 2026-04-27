@@ -79,7 +79,6 @@ body {
     -apple-system,
     "SF Pro Display",
     sans-serif;
-
   transition:
     background 0.35s ease,
     color 0.35s ease;
@@ -126,6 +125,7 @@ body {
   position: fixed;
   width: 100%;
   z-index: -1;
+
   background: radial-gradient(
     ellipse 80% 60% at 20% 30%,
     rgba(180, 210, 245, 0.25) 0%,
@@ -355,7 +355,7 @@ hr.div {
   display: flex;
   flex: 1;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: center;
   margin: 0 auto;
   max-width: 1160px;
   padding: 100px 48px 52px;
@@ -1174,5 +1174,12 @@ footer .wrap {
     flex-direction: column;
     max-width: 260px;
     width: 100%;
+  }
+}
+@media (min-width: 1440px) {
+  .hero-body {
+    justify-content: center;
+    padding-bottom: 80px;
+    padding-top: 15vh;
   }
 }
