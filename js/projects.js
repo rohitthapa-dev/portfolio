@@ -3,22 +3,22 @@ const projectWrap = document.getElementById("projWrap");
 
 const projects = [
   {
-    type: "Figma to Code",
-    title: "Figma Design<br />Implementation",
-    image: "assets/preview-figma.png",
-    alt: "Figma Design Implementation preview",
+    type: "Web Application",
+    title: "Afnoghar<br />Real Estate",
+    image: "assets/preview-afnoghar.png",
+    alt: "Afnoghar Real Estate preview",
     description:
-      "A pixel-checked build from a Figma layout into a responsive site, with spacing and interaction tuned to match the original design closely.",
-    chips: ["HTML5", "CSS3", "Figma"],
+      "A full-stack real estate marketplace connecting buyers, sellers, and administrators. Buyers can search properties using natural language (powered by Google Gemini AI), explore them on an interactive Leaflet map, save favorites, and book property tours. Sellers can list and manage properties with admin approval, while administrators have full oversight of users and property moderation.",
+    chips: ["Angular 19", "Node.js/Express 5", "Google Gemini AI"],
     links: [
       {
         label: "View live",
-        href: "https://figma-html-assignment-6a4d43.pages.bajratechnologies.com/",
+        href: "https://afnogharnepal.onrender.com",
         variant: "btn btn-fill btn-sm",
       },
       {
-        label: "GitLab &#8250;",
-        href: "https://git.bajratechnologies.com/j-26-02/j-26-02-angular/rohit-magar/figma-html-assignment",
+        label: "GitHub &#8250;",
+        href: "https://github.com/rohitthapa-dev/Afnoghar",
         variant: "lnk",
       },
     ],
@@ -56,6 +56,27 @@ const projects = [
       {
         label: "GitLab &#8250;",
         href: "https://git.bajratechnologies.com/j-26-02/j-26-02-angular/rohit-magar",
+        variant: "lnk",
+      },
+    ],
+  },
+  {
+    type: "Figma to Code",
+    title: "Figma Design<br />Implementation",
+    image: "assets/preview-figma.png",
+    alt: "Figma Design Implementation preview",
+    description:
+      "A pixel-checked build from a Figma layout into a responsive site, with spacing and interaction tuned to match the original design closely.",
+    chips: ["HTML5", "CSS3", "Figma"],
+    links: [
+      {
+        label: "View live",
+        href: "https://figma-html-assignment-6a4d43.pages.bajratechnologies.com/",
+        variant: "btn btn-fill btn-sm",
+      },
+      {
+        label: "GitLab &#8250;",
+        href: "https://git.bajratechnologies.com/j-26-02/j-26-02-angular/rohit-magar/figma-html-assignment",
         variant: "lnk",
       },
     ],
