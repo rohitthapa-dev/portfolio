@@ -1,68 +1,556 @@
 <!doctype html>
+
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Rohit - Portfolio</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Rohit Thapa Magar — Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Rohit Thapa Magar — Computer Engineering graduate and full-stack developer building fast, beautiful web experiences."
+    />
+    <meta
+      property="og:title"
+      content="Rohit Thapa Magar — Full-Stack Developer"
+    />
+    <meta
+      property="og:description"
+      content="I build fast, beautiful web experiences where clean code meets intentional design."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,300&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
-    <header>
-      <h1>Rohit Thapa Magar</h1>
-      <p>A collection of my recent assignments and projects.</p>
-    </header>
+    <div id="prog"></div>
+    <div id="amb"></div>
 
-    <main class="assignment-container">
-      <section class="assignment-card">
-        <div class="card-info">
-          <h3>Phone Directory (Bash CLI Tool)</h3>
-          <p>
-            A simple phone directory application that allows users to add, view,
-            search, update, and delete contacts.
+    <nav id="nav">
+      <div class="nav-logo">Rohit Thapa Magar</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-end">
+        <button id="dm-toggle" aria-label="Toggle theme">
+          <svg
+            class="icon-moon"
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg
+            class="icon-sun"
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+        <button class="ham" id="ham" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mob" id="mob">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <section id="hero">
+      <div class="hero-body">
+        <div class="hero-top-row rw">
+          <div class="hero-tag">
+            <span class="bdot"></span>
+            Available for work
+          </div>
+          <span class="hero-index">Kathmandu, NP</span>
+        </div>
+        <div class="av-row rw d1">
+          <div class="av-wrap">
+            <img src="assets/avatar.jpg" alt="Rohit" />
+            <div class="av-ring"></div>
+          </div>
+          <div>
+            <div class="av-name">Rohit Thapa Magar</div>
+            <div class="av-loc">Computer Engineer · Full-Stack Developer</div>
+          </div>
+        </div>
+        <h1 class="hero-h1 rw d2">
+          <span class="solid" id="scramble-web">Web</span>
+          <span class="ghost hero-indent">Developer</span>
+        </h1>
+        <div class="hero-bottom rw d3">
+          <p class="hero-sub">
+            I build fast, beautiful web experiences where clean code meets
+            intentional design.
           </p>
+          <div class="hero-btns">
+            <a href="#projects" class="btn btn-fill">View my work</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-divider"></div>
+    </section>
+
+    <hr class="div" />
+
+    <section id="about" class="sec-pad">
+      <div class="wrap">
+        <div class="about-grid">
+          <div>
+            <span class="eyebrow rw">About</span>
+            <h2 class="sec-h rw d1">
+              Built on<br /><span class="dim">craft &amp; code.</span>
+            </h2>
+            <p class="about-p rw d2">
+              Hey, I'm <strong>Rohit</strong>, a Computer Engineering graduate
+              and full-stack developer based in Kathmandu. My background spans
+              Angular, MERN stack, and REST APIs — with a deep focus on frontend
+              craft and production-ready code.
+            </p>
+            <p class="about-p rw d3">
+              I focus on precision in every detail from layout and motion to
+              performance optimization. For me, design and engineering are not
+              separate disciplines, but integrated parts of the same process,
+              and I work confidently across both.
+            </p>
+            <div class="trait-list rw d4">
+              <div class="trait-row">
+                <span class="trait-n">01</span>
+                <div>
+                  <div class="trait-title">Full-stack trained</div>
+                  <div class="trait-desc">
+                    MERN stack &amp; REST APIs — end to end
+                  </div>
+                </div>
+              </div>
+              <div class="trait-row">
+                <span class="trait-n">02</span>
+                <div>
+                  <div class="trait-title">Computer Engineering</div>
+                  <div class="trait-desc">
+                    Strong CS fundamentals and systems thinking
+                  </div>
+                </div>
+              </div>
+              <div class="trait-row">
+                <span class="trait-n">03</span>
+                <div>
+                  <div class="trait-title">UI/UX focused</div>
+                  <div class="trait-desc">
+                    Figma to code design precision at every layer
+                  </div>
+                </div>
+              </div>
+              <div class="trait-row">
+                <span class="trait-n">04</span>
+                <div>
+                  <div class="trait-title">Performance-driven</div>
+                  <div class="trait-desc">
+                    Fast, accessible, production-ready interfaces
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="div" />
+
+    <section id="experience" class="sec-pad">
+      <div class="wrap">
+        <span class="eyebrow rw">Experience</span>
+        <h2 class="sec-h rw d1">
+          Where I've<br /><span class="dim">been.</span>
+        </h2>
+        <p class="exp-intro rw d2">
+          A short record of the roles that shaped how I build, ship, and work
+          with teams.
+        </p>
+        <div class="exp-list rw d3">
+          <div class="exp-item">
+            <div class="exp-left">
+              <span class="exp-period">Feb 2026 — May 2026</span>
+            </div>
+            <div class="exp-right">
+              <div class="exp-header">
+                <div>
+                  <div class="exp-role">Angular Trainee</div>
+                  <div class="exp-company">
+                    Bajra Technologies · Full-time · On-site
+                  </div>
+                </div>
+                <span class="exp-badge">Most recent</span>
+              </div>
+              <ul class="exp-bullets">
+                <li>
+                  Joined Bajra's Angular trainee program and worked through a
+                  fast-paced product workflow with code reviews, standups, and
+                  team handoffs.
+                </li>
+                <li>
+                  Built multiple Angular projects, including
+                  <strong>Afnoghar</strong>, a real estate website built on
+                  Angular with reusable components and a production-style UI.
+                </li>
+                <li>
+                  Worked across routing, services, RxJS streams, API
+                  integration, and reusable UI components during daily Agile
+                  development.
+                </li>
+                <li>
+                  Kept the work moving with daily standups and iterative Agile
+                  delivery.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-left">
+              <span class="exp-period">Feb 2024 — Sep 2025</span>
+            </div>
+            <div class="exp-right">
+              <div class="exp-header">
+                <div>
+                  <div class="exp-role">Web Developer</div>
+                  <div class="exp-company">
+                    Yume Consultancy · Full-time · On-site
+                  </div>
+                </div>
+              </div>
+              <ul class="exp-bullets">
+                <li>
+                  Built and maintained the official company website using
+                  WordPress, HTML, CSS, JavaScript, and PHP.
+                </li>
+                <li>
+                  Managed SEO, domain setup, hosting, and performance tuning for
+                  a site serving 100+ monthly visitors.
+                </li>
+                <li>
+                  Coordinated site updates with the business side so changes
+                  stayed useful, timely, and aligned with operations.
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
 
-        <div class="card-buttons">
-          <a
-            href="https://git.bajratechnologies.com/j-26-02/j-26-02-angular/rohit-magar/linuxassignment-repo"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn github-btn"
+        <div class="cert-row rw d3">
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
           >
-            GitHub
-          </a>
-        </div>
-      </section>
-
-      <section class="assignment-card">
-        <div class="card-info">
-          <h3>Figma to HTML Landing Page</h3>
-          <p>Converted Figma design into a responsive HTML & CSS website.</p>
-        </div>
-
-        <div class="card-buttons">
-          <a
-            href="http://figma-html-assignment-6a4d43.pages.bajratechnologies.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn live-btn"
+            <circle cx="12" cy="8" r="6" />
+            <path d="M8 14l-2 7 6-3 6 3-2-7" />
+          </svg>
+          <span class="cert-label">Certification</span>
+          <span class="cert-name"
+            >MERN Stack Full-Stack Development — Mindrisers Institute · Dec
+            2025</span
           >
-            Live Demo
-          </a>
-
           <a
-            href="https://git.bajratechnologies.com/j-26-02/j-26-02-angular/rohit-magar/figma-html-assignment"
+            href="https://www.mindrisers.com.np/certificate/validate/MR-82028-MS"
             target="_blank"
-            rel="noopener noreferrer"
-            class="btn github-btn"
+            rel="noopener"
+            class="cert-link"
+            >Verify &#8250;</a
           >
-            GitHub
-          </a>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
+
+    <hr class="div" />
+
+    <section id="projects" class="sec-pad">
+      <div class="wrap" style="margin-bottom: 44px">
+        <span class="eyebrow rw">Selected work</span>
+        <h2 class="sec-h rw d1">
+          What I've<br /><span class="dim">built.</span>
+        </h2>
+      </div>
+      <div class="proj-outer" id="projWrap">
+        <div class="proj-track" id="projTrack">
+        </div>
+      </div>
+    </section>
+
+    <hr class="div" />
+
+    <section id="contact" class="sec-pad">
+      <div class="wrap">
+        <span class="eyebrow rw">Contact</span>
+        <h2 class="sec-h rw d1">
+          Let's build<br /><span class="dim">something great.</span>
+        </h2>
+        <div class="contact-grid" style="margin-top: 56px">
+          <div class="rw d2">
+            <p class="contact-intro">
+              Have a project in mind, want to collaborate, or just say hi? I
+              reply fast.
+            </p>
+            <div class="cline">
+              <svg
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <strong>Kathmandu, Nepal</strong>
+            </div>
+            <div class="cline">
+              <svg
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <div>
+                <strong>
+                  <a
+                    href="mailto:rohitthapa11223@gmail.com"
+                    style="color: inherit; text-decoration: none"
+                    >rohitthapa11223@gmail.com</a
+                  >
+                </strong>
+                <p class="reply-note">Usually replies within a day</p>
+              </div>
+            </div>
+            <div class="cline">
+              <svg
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+              <strong>Open to freelance &amp; full-time</strong>
+            </div>
+            <div class="contact-socials">
+              <a
+                href="https://www.linkedin.com/in/rohit-thapa-magar-341365265/"
+                target="_blank"
+                rel="noopener"
+                class="lnk"
+                >LinkedIn &#8250;</a
+              >
+              <a
+                href="https://github.com/rohitthapa-dev"
+                target="_blank"
+                rel="noopener"
+                class="lnk"
+                >GitHub &#8250;</a
+              >
+              <a
+                href="https://git.bajratechnologies.com/rohit.mgr"
+                target="_blank"
+                rel="noopener"
+                class="lnk"
+                >GitLab &#8250;</a
+              >
+              <a
+                href="https://www.instagram.com/roheet_mgr/"
+                target="_blank"
+                rel="noopener"
+                class="lnk"
+                >Instagram &#8250;</a
+              >
+            </div>
+          </div>
+          <div class="rw d3">
+            <div class="cform">
+              <div class="fg">
+                <label>Name</label>
+                <input
+                  type="text"
+                  id="cname"
+                  placeholder="Your full name"
+                  autocomplete="off"
+                />
+              </div>
+              <div class="fg">
+                <label>Email</label>
+                <input
+                  type="email"
+                  id="cemail"
+                  placeholder="your@email.com"
+                  autocomplete="off"
+                />
+              </div>
+              <div class="fg">
+                <label>Message</label>
+                <textarea
+                  id="cmsg"
+                  rows="5"
+                  placeholder="Tell me about your project&#8230;"
+                ></textarea>
+              </div>
+              <button
+                id="csend"
+                class="btn btn-fill"
+                style="
+                  width: 100%;
+                  justify-content: center;
+                  border-radius: var(--rsm);
+                "
+              >
+                <span id="ctxt">Send message</span>
+                <span id="cspin" style="display: none">Sending&#8230;</span>
+              </button>
+              <div class="form-ok" id="fsuc">
+                Message sent — I'll get back to you soon.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <footer>
-      <p>&copy; Rohit Thapa Magar. Built with HTML & CSS.</p>
+      <div class="wrap">
+        <div class="foot-left">
+          <p class="fl">Rohit Thapa Magar</p>
+          <p class="fc">&#169; 2026 &#183; All rights reserved</p>
+        </div>
+        <div class="foot-socials">
+          <a
+            href="https://www.linkedin.com/in/rohit-thapa-magar-341365265/"
+            target="_blank"
+            rel="noopener"
+            class="foot-social-link"
+          >
+            <svg
+              width="15"
+              height="15"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+              />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+            LinkedIn
+          </a>
+          <a
+            href="https://github.com/rohitthapa-dev"
+            target="_blank"
+            rel="noopener"
+            class="foot-social-link"
+          >
+            <svg
+              width="15"
+              height="15"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+              />
+            </svg>
+            GitHub
+          </a>
+          <a
+            href="https://www.instagram.com/roheet_mgr/"
+            target="_blank"
+            rel="noopener"
+            class="foot-social-link"
+          >
+            <svg
+              width="15"
+              height="15"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+            Instagram
+          </a>
+        </div>
+      </div>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="module" src="js/main.js"></script>
   </body>
 </html>
